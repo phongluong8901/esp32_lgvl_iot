@@ -8,8 +8,8 @@
       "args": [],
       "stopAtEntry": false,
       "externalConsole": true,
-      "cwd": "d:/A_HackerBasic/All_projects/Embbeded/esp32-tft/proj_2/src",
-      "program": "d:/A_HackerBasic/All_projects/Embbeded/esp32-tft/proj_2/src/build/Debug/outDebug",
+      "cwd": "d:/A_HackerBasic/All_projects/Embbeded/esp32-tft/proj_6/src",
+      "program": "d:/A_HackerBasic/All_projects/Embbeded/esp32-tft/proj_6/src/build/Debug/outDebug",
       "MIMode": "gdb",
       "miDebuggerPath": "gdb",
       "setupCommands": [
